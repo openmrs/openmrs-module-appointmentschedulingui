@@ -26,6 +26,7 @@ jobs:
       development_version: ${{ inputs.development_version }}
       branch: ${{ inputs.branch }}
       java_version: '8'
+      maven_profiles: 'docker'
     secrets:
       MAVEN_REPO_USERNAME: ${{ secrets.MAVEN_REPO_USERNAME }}
       MAVEN_REPO_API_KEY: ${{ secrets.MAVEN_REPO_API_KEY }}
